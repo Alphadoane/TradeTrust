@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package identity;
+
+service IdentityService {
+  rpc GetMerchantIdentity (IdentityRequest) returns (IdentityResponse);
+}
+
+message IdentityRequest {
+  string merchant_id = 1;
+}
+
+message IdentityResponse {
+  string id = 1;
+  string name = 2;
+  string rmk_version = 3;
+  string status = 4;
+  int32 age_days = 5;
+}

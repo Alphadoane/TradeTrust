@@ -1,0 +1,17 @@
+{
+    "active_version": "v1.0.0",
+    "stable_version": "v1.0.0",
+    "last_rollback": 1772481239.7231953,
+    "history": [
+        {
+            "action": "promoted_to_stable",
+            "version": "v1.0.0",
+            "timestamp": 1772481227.6457782
+        },
+        {
+            "action": "rollback",
+            "target_version": "v1.0.0",
+            "timestamp": 1772481239.7231975
+        }
+    ]
+}
